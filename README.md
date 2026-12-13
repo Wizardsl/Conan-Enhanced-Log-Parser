@@ -187,7 +187,7 @@ python parser.py --replay ConanSandbox.log
 
 Если парсер вам полезен, можно поддержать его развитие:
 
-- ☕ Buy Me a Coffee: https://www.buymeacoffee.com/wizardsurvival
+- ko-fi: https://ko-fi.com/wizardsl
 - PayPal: wizard.give@gmail.com
 
 ### Лицензия

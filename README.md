@@ -188,7 +188,7 @@ python parser.py --replay ConanSandbox.log
 Если парсер вам полезен, можно поддержать его развитие:
 
 - ko-fi: https://ko-fi.com/wizardsl
-- PayPal: wizard.give@gmail.com
+- PayPal: https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=wizard.give@gmail.com&currency_code=USD
 
 ### Лицензия
 

@@ -187,8 +187,9 @@ python parser.py --replay ConanSandbox.log
 
 Если парсер вам полезен, можно поддержать его развитие:
 
-- ko-fi: https://ko-fi.com/wizardsl
-- PayPal: https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=wizard.give@gmail.com&currency_code=USD
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/wizardsl)
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=wizard.give@gmail.com&currency_code=USD)
+[![ЮMoney](https://img.shields.io/badge/ЮMoney-Donate-8B3FFD?logo=yoomoney&logoColor=white)](https://yoomoney.ru/to/4100115040700492)
 
 ### Лицензия
 
